@@ -1,0 +1,632 @@
+@font-face {
+  font-family: "Source Sans 3";
+  src: url("assets/source-sans-3.woff2") format("woff2");
+  font-weight: 200 900;
+  font-display: swap;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-padding-top: 20px;
+}
+
+body {
+  margin: 0;
+  font-family: "Source Sans 3", Arial, sans-serif;
+  font-size: 18px;
+  line-height: 1.55;
+  color: rgb(25, 43, 62);
+  background: white;
+}
+
+h1,
+h2,
+h3,
+p,
+figure,
+dl,
+dd,
+blockquote {
+  margin: 0;
+}
+
+h1,
+h2,
+h3 {
+  line-height: 1.12;
+}
+
+h1 {
+  margin: 15px 0 28px;
+  font-size: 56px;
+  font-weight: 300;
+  letter-spacing: -1.4px;
+}
+
+h2 {
+  font-size: 48px;
+  font-weight: 350;
+}
+
+h3,
+dt {
+  font-size: 21px;
+  font-weight: 650;
+}
+
+a {
+  color: inherit;
+  text-underline-offset: 0.2em;
+}
+
+a:focus-visible,
+summary:focus-visible {
+  outline: 2px solid rgb(55, 118, 149);
+  outline-offset: 5px;
+}
+
+img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.page {
+  width: 92%;
+  max-width: 1180px;
+  margin: 0 auto;
+}
+
+.section {
+  padding: 96px 0;
+}
+
+.section > h2 {
+  margin-bottom: 24px;
+}
+
+.skip {
+  position: absolute;
+  z-index: 1;
+  left: 20px;
+  top: 12px;
+  padding: 8px 12px;
+  background: white;
+  transform: translateY(-200%);
+}
+
+.skip:focus {
+  transform: none;
+}
+
+header,
+nav,
+footer .page {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+header {
+  justify-content: space-between;
+  gap: 24px 40px;
+  min-height: 140px;
+  padding: 24px 0;
+}
+
+.logo {
+  display: inline-grid;
+  color: rgb(23, 53, 80);
+  text-decoration: none;
+  text-transform: uppercase;
+}
+
+.logo span:first-child {
+  font-family: Arial, sans-serif;
+  font-size: 50px;
+  line-height: 0.94;
+  letter-spacing: 0.12em;
+}
+
+.logo span:last-child {
+  margin-top: 7px;
+  font-size: 15px;
+  letter-spacing: 0.31em;
+}
+
+nav {
+  gap: 10px 30px;
+  color: rgb(55, 97, 123);
+  font-size: 14px;
+  font-weight: 650;
+  letter-spacing: 0.095em;
+  text-transform: uppercase;
+}
+
+nav a,
+.intro-links a {
+  text-decoration: none;
+}
+
+nav a:hover,
+.intro-links a:hover {
+  text-decoration: underline;
+}
+
+.intro,
+.columns {
+  display: grid;
+  align-items: center;
+}
+
+.intro {
+  grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+  gap: 76px;
+  min-height: 422px;
+  padding: 76px 0;
+}
+
+.subtitle,
+.button,
+.intro-links a {
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+}
+
+.subtitle {
+  color: rgb(55, 97, 123);
+}
+
+.button {
+  display: inline-block;
+  min-height: 50px;
+  padding: 14px 24px;
+  color: rgb(23, 53, 80);
+  background: rgb(233, 241, 245);
+  text-decoration: none;
+  text-align: center;
+}
+
+.button:hover {
+  background: rgb(220, 235, 242);
+}
+
+.intro-links,
+.tier dl {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+}
+
+.intro-links > div {
+  padding-top: 14px;
+  border-top: 1px solid rgb(202, 216, 223);
+}
+
+.intro-links p {
+  max-width: 26ch;
+  margin-bottom: 7px;
+  color: rgb(77, 102, 118);
+}
+
+.intro-links a {
+  color: rgb(23, 53, 80);
+}
+
+.landscape {
+  display: grid;
+  grid-template-rows: 180px 1fr;
+}
+
+.landscape > img {
+  grid-row: 1 / 3;
+  grid-column: 1;
+  height: 397px;
+  object-fit: cover;
+  object-position: center 46%;
+}
+
+.landscape-panel {
+  grid-row: 2;
+  grid-column: 1;
+  padding-bottom: 16px;
+}
+
+.landscape-copy {
+  max-width: 592px;
+  padding: 54px;
+  background: rgb(233, 241, 245);
+}
+
+.landscape-copy p {
+  max-width: 43ch;
+  margin-top: 14px;
+  color: rgb(77, 102, 118);
+}
+
+details {
+  border-bottom: 1px solid rgb(202, 216, 223);
+}
+
+details:first-of-type {
+  border-top: 1px solid rgb(202, 216, 223);
+}
+
+summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 18px 0;
+  list-style: none;
+  font-size: 26px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+summary::-webkit-details-marker {
+  display: none;
+}
+
+summary:hover,
+.icon {
+  color: rgb(55, 97, 123);
+}
+
+.icon::before {
+  content: "+";
+  font-size: 22px;
+  font-weight: 400;
+}
+
+details[open] .icon::before {
+  content: "−";
+}
+
+details p {
+  max-width: 65ch;
+  padding: 0 32px 18px 0;
+  color: rgb(77, 102, 118);
+}
+
+.columns {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 0.9fr);
+  gap: 90px;
+}
+
+.columns h2 {
+  margin-bottom: 22px;
+}
+
+.industries > div {
+  padding: 14px 0;
+  border-top: 1px solid rgb(202, 216, 223);
+}
+
+.industries p {
+  margin-top: 4px;
+  color: rgb(77, 102, 118);
+}
+
+.industry-photo,
+.portrait {
+  padding: 0 24px 24px 0;
+  background: linear-gradient(rgb(233, 241, 245), rgb(233, 241, 245)) right bottom / 91% 86% no-repeat;
+}
+
+.industry-photo {
+  align-self: stretch;
+  display: grid;
+  align-items: center;
+}
+
+.industry-photo img {
+  height: 346px;
+  object-fit: cover;
+}
+
+#approach,
+#about {
+  background: rgb(242, 247, 249);
+}
+
+#approach h2 {
+  margin-bottom: 36px;
+  text-align: center;
+}
+
+.steps {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 26px 64px;
+  margin: 0;
+  padding-left: 20px;
+}
+
+.steps li::marker {
+  color: rgb(55, 97, 123);
+  font-weight: 650;
+}
+
+.steps p,
+.tier dd {
+  margin-top: 6px;
+  color: rgb(77, 102, 118);
+}
+
+#client-work article {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 2.1fr);
+  gap: 8px 64px;
+  padding: 20px 0;
+  border-top: 1px solid rgb(202, 216, 223);
+}
+
+.partner {
+  display: flex;
+  align-items: center;
+  align-self: start;
+  gap: 10px;
+}
+
+.partner img {
+  width: auto;
+  height: 34px;
+  flex-shrink: 0;
+}
+
+#client-work p,
+#tiers p {
+  color: rgb(77, 102, 118);
+}
+
+#client-work article a {
+  display: inline-block;
+  margin-top: 7px;
+  color: rgb(55, 97, 123);
+}
+
+.portrait {
+  max-width: 384px;
+}
+
+.portrait figcaption {
+  margin: 8px 0 0 12px;
+  color: rgb(77, 102, 118);
+  font-size: 14px;
+}
+
+#about p + p {
+  margin-top: 12px;
+}
+
+blockquote {
+  margin-top: 20px;
+  padding-left: 16px;
+  border-left: 2px solid rgb(125, 169, 191);
+  color: rgb(77, 102, 118);
+}
+
+.tier {
+  padding: 22px 0;
+  border-top: 1px solid rgb(202, 216, 223);
+}
+
+.tier dl {
+  margin-top: 14px;
+}
+
+#contact {
+  text-align: center;
+}
+
+#contact p {
+  margin: 8px 0 16px;
+  color: rgb(77, 102, 118);
+}
+
+address {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 4px 24px;
+  font-style: normal;
+}
+
+address a {
+  color: rgb(23, 53, 80);
+  overflow-wrap: anywhere;
+}
+
+footer {
+  padding: 36px 0;
+  background: rgb(23, 53, 80);
+  color: rgb(228, 237, 242);
+  font-size: 15px;
+}
+
+footer .page {
+  justify-content: space-between;
+  gap: 10px 24px;
+}
+
+/* Smaller screens */
+@media (max-width: 1000px) {
+  header {
+    min-height: 108px;
+  }
+
+  h1 {
+    font-size: 44px;
+  }
+
+  h2 {
+    font-size: 39px;
+  }
+
+  .section {
+    padding: 64px 0;
+  }
+
+  .logo span:first-child {
+    font-size: 38px;
+  }
+
+  .logo span:last-child {
+    font-size: 12px;
+  }
+
+  nav {
+    column-gap: 18px;
+  }
+
+  .intro {
+    gap: 40px;
+    padding: 46px 0;
+  }
+
+  .intro-links,
+  .tier dl {
+    gap: 30px;
+  }
+
+  .landscape {
+    grid-template-rows: 112px 1fr;
+  }
+
+  .landscape > img {
+    height: 270px;
+  }
+
+  .landscape-copy {
+    padding: 32px;
+  }
+
+  summary {
+    font-size: 22px;
+  }
+
+  .columns,
+  #client-work article {
+    column-gap: 42px;
+  }
+
+  .industry-photo img {
+    height: 256px;
+  }
+}
+
+@media (max-width: 784px) {
+  .intro,
+  .columns {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .intro {
+    min-height: 0;
+  }
+
+  .landscape-copy,
+  .industry-photo {
+    max-width: 544px;
+  }
+}
+
+@media (max-width: 592px) {
+  h1 {
+    font-size: 39px;
+    letter-spacing: -1px;
+  }
+
+  h2 {
+    font-size: 32px;
+  }
+
+  .page {
+    width: calc(100% - 40px);
+  }
+
+  .section {
+    padding: 44px 0;
+  }
+
+  .intro {
+    gap: 32px;
+    padding: 40px 0;
+  }
+
+  .intro-links {
+    gap: 20px 16px;
+  }
+
+  .intro-links a {
+    letter-spacing: 0.085em;
+  }
+
+  .landscape > img {
+    height: 256px;
+  }
+
+  .landscape-copy {
+    padding: 24px;
+  }
+
+  summary {
+    font-size: 20px;
+  }
+
+  .columns {
+    gap: 32px;
+  }
+
+  .industry-photo,
+  .portrait {
+    padding: 0 12px 12px 0;
+  }
+
+  #client-work article,
+  .steps,
+  .tier dl {
+    grid-template-columns: 1fr;
+  }
+
+  .tier dl {
+    gap: 20px;
+  }
+
+  #approach h2,
+  #contact {
+    text-align: left;
+  }
+
+  address {
+    justify-content: flex-start;
+  }
+}
+
+footer nav {
+  color: inherit;
+  text-transform: none;
+  letter-spacing: normal;
+  font-weight: 400;
+}
+
+.credits dl {
+  max-width: 760px;
+  margin-top: 28px;
+}
+
+.credits dl div {
+  padding: 16px 0;
+  border-top: 1px solid rgb(202, 216, 223);
+}
+
+.credits dd {
+  margin-top: 4px;
+}
